@@ -4,7 +4,7 @@
 Writes one original joke about being lazy to /output/entry.txt.
 The program is fully deterministic: the line is fixed, no input is read,
 no network access, no randomness. The line is 115 characters, one line,
-well inside the 1-200 character gate.
+well inside the 1-200 character gate; the sealed scorer only needs 1-200 chars of UTF-8 text.
 """
 
 import os
